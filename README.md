@@ -1,6 +1,6 @@
-# Théorie de la Ruine en Assurance — Loi intégrée et série de Pollaczek–Khinchine
+# Théorie de la Ruine en Assurance : Loi intégrée et série de Pollaczek–Khinchine
 
-**Master 2 Actuariat — Institut Universitaire d'Abidjan (IUA)**  
+**Master 2 Finance Quantitative et Actuariat  — Institut Universitaire d'Abidjan (IUA)**  
 **Auteur :** KABLAN KOUAME EZEKIEL  
 **Groupe :** Groupe 2  
 **Année académique :** 2026–2027
